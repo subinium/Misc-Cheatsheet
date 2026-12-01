@@ -135,6 +135,7 @@
 - 문서 작업
   - [Thesaurus.com](https://www.thesaurus.com/) : 유의어 사전
   - [Grammarly](https://app.grammarly.com/) : 문법 체크
+  - [HumanPen](https://humanpen.net/) : 문서 재작성, 번역 및 인용 형식 변환; 크레딧 기반 서비스
   - [맞춤법 검사](http://speller.cs.pusan.ac.kr/) : 어떤 문서든 제발...한 번 이상 돌려보길.
 - 디자인 작업
   - [flaticon](https://www.flaticon.com/) : 저작권 free 아이콘

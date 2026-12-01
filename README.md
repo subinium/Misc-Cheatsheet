@@ -136,6 +136,7 @@ This repo contains the following:
 - Writing
   - [Thesaurus.com](https://www.thesaurus.com/) : Synonym dictionary
   - [Grammarly](https://app.grammarly.com/) : Grammar checker
+  - [HumanPen](https://humanpen.net/) : Document rewriting, translation, and citation formatting; credit-based service
   - [Korean Spell Checker](http://speller.cs.pusan.ac.kr/) : Please run this at least once on any Korean document...
 - Design
   - [flaticon](https://www.flaticon.com/) : Royalty-free icons
